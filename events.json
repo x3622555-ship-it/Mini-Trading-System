@@ -1,0 +1,22 @@
+[
+  {
+    "ts": "2025-11-16T12:24:25.683961+00:00",
+    "type": "OrderCreated",
+    "data": {
+      "symbol": "AAPL",
+      "qty": 10,
+      "side": "BUY",
+      "state": "NEW"
+    }
+  },
+  {
+    "ts": "2025-11-16T12:24:25.684014+00:00",
+    "type": "OrderValidated",
+    "data": {
+      "symbol": "AAPL",
+      "qty": 10,
+      "side": "BUY",
+      "state": "NEW"
+    }
+  }
+]
